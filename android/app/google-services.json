@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1061297286299",
+    "project_id": "soniq-62441",
+    "storage_bucket": "soniq-62441.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061297286299:android:69dde1ce17b6a88fe0ea3e",
+        "android_client_info": {
+          "package_name": "com.example.soniq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDczrq36aTNjeT-YeGsG1KT4jL8RuVgdA4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
